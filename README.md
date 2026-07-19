@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Transferit Zip & Upload → Discord
 
 Right-click a file, a folder, or empty space inside a folder → it gets
@@ -82,4 +81,4 @@ the installed files.
 =======
 # oneclick-transferit-uploader
 A zero-config Windows automation tool: right-click any file or folder, and it gets zipped, uploaded to transfer.it (no MEGA/transfer.it account needed), the link posted to your Discord channel, and the original deleted — all via native Windows notifications, no console windows.
->>>>>>> f78595bc06cc388ed312b321cdc458cd8e412c4f
+
