@@ -1,0 +1,9 @@
+# Never relevant to this repo — config is only ever generated locally
+# at install time, inside the user's chosen install folder, not here.
+config.json
+
+__pycache__/
+*.pyc
+*.zip
+Thumbs.db
+Desktop.ini
